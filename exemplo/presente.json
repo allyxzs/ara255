@@ -1,0 +1,19 @@
+{
+  "ocasiao": "Aniversário de 80 anos",
+  "homenageado": "Vó Cida",
+  "data": "2026-12-20",
+  "orcamento_centavos": 60000,
+  "manter_segredo": true,
+  "participantes": [
+    {"nome": "Lia", "contribuicao_centavos": 15000, "confirmado": true},
+    {"nome": "Rafa", "contribuicao_centavos": 15000, "confirmado": true},
+    {"nome": "Theo", "contribuicao_centavos": 10000, "confirmado": true},
+    {"nome": "Mia", "contribuicao_centavos": 15000, "confirmado": true},
+    {"nome": "Bento", "contribuicao_centavos": 0, "confirmado": false}
+  ],
+  "ideias": [
+    {"titulo": "Kit jardinagem premium", "preco_centavos": 54990, "votos": 4},
+    {"titulo": "Day spa para dois", "preco_centavos": 70000, "votos": 3},
+    {"titulo": "Livro de receitas ilustrado", "preco_centavos": 18990, "votos": 2}
+  ]
+}
